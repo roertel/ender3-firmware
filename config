@@ -1,0 +1,8 @@
+marlin_branch=lts-2.1.2
+configurations_branch=release-2.1.2
+printer_make=Creality
+printer_model="Ender-3 Pro"
+printer_board=CrealityV422
+board_type=STM32F103RET6_creality
+PLATFORMIO_BUILD_FLAGS=""
+PLATFORMIO_INCLUDE_DIR="$PWD/Configurations/config/examples/${printer_make}/${printer_model}/${printer_board}"
